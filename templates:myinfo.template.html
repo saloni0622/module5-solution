@@ -1,0 +1,11 @@
+<h2>My Info</h2>
+<div ng-if="!myInfo.user">
+  <p>You have not signed up yet. <a ui-sref="signup">Sign up now!</a></p>
+</div>
+
+<div ng-if="myInfo.user">
+  <p><strong>Name:</strong> {{myInfo.user.firstName}} {{myInfo.user.lastName}}</p>
+  <p><strong>Email:</strong> {{myInfo.user.email}}</p>
+  <p><strong>Phone:</strong> {{myInfo.user.phone}}</p>
+  <p><strong>Favorite Item:</strong> {{myInfo.user.menuItem}}</p>
+</div>

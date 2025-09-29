@@ -1,0 +1,31 @@
+<h2>Sign Up</h2>
+<form name="signUpForm" ng-submit="signUp.submit()" novalidate>
+  <div class="mb-3">
+    <label>First Name</label>
+    <input type="text" class="form-control" ng-model="signUp.user.firstName" required>
+  </div>
+  <div class="mb-3">
+    <label>Last Name</label>
+    <input type="text" class="form-control" ng-model="signUp.user.lastName" required>
+  </div>
+  <div class="mb-3">
+    <label>Email</label>
+    <input type="email" class="form-control" ng-model="signUp.user.email" required>
+  </div>
+  <div class="mb-3">
+    <label>Phone</label>
+    <input type="tel" class="form-control" ng-model="signUp.user.phone" required>
+  </div>
+  <div class="mb-3">
+    <label>Favorite Menu Item Short Name</label>
+    <input type="text" class="form-control" ng-model="signUp.user.menuItem" required>
+    <div class="text-danger" ng-if="signUp.invalidMenuItem">
+      No such menu item exists.
+    </div>
+  </div>
+  <button class="btn btn-primary" type="submit">Submit</button>
+
+  <div class="text-success mt-3" ng-if="signUp.completed">
+    Your information has been saved!
+  </div>
+</form>
